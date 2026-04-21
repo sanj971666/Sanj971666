@@ -1,0 +1,6 @@
+{
+  "name": "ResourceVault",
+  "description": "A personal resource database to categorize and manage skills, interests, and projects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
